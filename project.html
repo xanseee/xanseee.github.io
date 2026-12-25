@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Сборка игровых компьютеров</title>
+    <link rel="stylesheet" href="rig.css">
+    <script src="rig.js" defer></script>
+</head>
+<body>
+<header id="home">
+    <div class="container navigation">
+        <a class="brand" href="#home">RIG<span>LAB</span><small>Мастерская ПК</small></a>
+        <button id="menu-button" class="menu-button" type="button" aria-label="Открыть меню" aria-expanded="false" aria-controls="menu">☰</button>
+        <nav id="menu" aria-label="Главное меню">
+            <ul class="menu">
+                <li><a href="#builds">Сборки</a></li>
+                <li class="dropdown"><button type="button" aria-expanded="false">Услуги ▾</button>
+                    <ul class="submenu">
+                        <li><a href="#services">Сборка ПК</a></li>
+                        <li><a href="#services">Диагностика</a></li>
+                        <li><a href="#services">Апгрейд</a></li>
+                    </ul>
+                </li>
+                <li><a href="#process">Как работаем</a></li>
+                <li><a href="#gallery">Галерея</a></li>
+                <li><a href="#faq">FAQ</a></li>
+                <li><a class="nav-contact" href="#contact">Оставить заявку</a></li>
+            </ul>
+        </nav>
+    </div>
+    <section class="hero">
+        <video class="hero-video" autoplay muted loop playsinline preload="metadata" poster="rig-assets/pc1.webp">
+            <source src="rig-assets/workshop.mp4" type="video/mp4">
+        </video>
+        <div class="container hero-content">
+            <p class="eyebrow">СБОРКА · НАСТРОЙКА · АПГРЕЙД</p>
+            <h1>Твой компьютер.<br><span>Твои правила.</span></h1>
+            <p>Подбираем комплектующие под игры, работу и бюджет. Собираем, тестируем и настраиваем компьютер до полной готовности.</p>
+            <a class="button" href="#builds">Выбрать сборку <span aria-hidden="true">→</span></a>
+            <a class="text-link" href="#contact">Нужна консультация?</a>
+        </div>
+    </section>
+    <div class="container stats">
+        <div><strong>1080p — 4K</strong><span>Сборки под разные разрешения</span></div>
+        <div><strong>100%</strong><span>Проверка совместимости</span></div>
+        <div><strong>3 этапа</strong><span>От подбора до тестирования</span></div>
+    </div>
+</header>
+<main>
+<section id="builds" class="container section">
+    <div class="section-title"><div><p class="eyebrow">КОНФИГУРАЦИИ</p><h2>Выбери свой уровень</h2></div><p>Три примера комплектаций. Итоговый состав подбирается индивидуально.</p></div>
+    <div class="build-grid">
+        <article class="build-card"><img src="rig-assets/pc1.webp" alt="Чёрный игровой компьютер с голубой подсветкой"><div class="card-content"><p class="eyebrow">FULL HD</p><h3>START</h3><p>Для онлайн-игр и повседневных задач.</p><ul><li>Ryzen 5 5600</li><li>GeForce RTX 4060</li><li>16 ГБ оперативной памяти</li><li>SSD 1 ТБ</li></ul><a href="#contact" class="button outline choice" data-build="START">Обсудить сборку</a></div></article>
+        <article class="build-card"><img src="rig-assets/pc2.webp" alt="Белый компьютер с фиолетовой подсветкой"><div class="card-content"><p class="eyebrow">QUAD HD</p><h3>PRO</h3><p>Для современных игр в 1440p.</p><ul><li>Ryzen 5 7500F</li><li>GeForce RTX 5070</li><li>32 ГБ оперативной памяти</li><li>SSD 1 ТБ</li></ul><a href="#contact" class="button choice" data-build="PRO">Обсудить сборку</a></div></article>
+        <article class="build-card"><img src="rig-assets/pc4.webp" alt="Игровой компьютер с янтарной подсветкой"><div class="card-content"><p class="eyebrow">ULTRA HD</p><h3>ULTRA</h3><p>Для высоких настроек и творческих задач.</p><ul><li>Ryzen 7 9800X3D</li><li>GeForce RTX 5080</li><li>64 ГБ оперативной памяти</li><li>SSD 2 ТБ</li></ul><a href="#contact" class="button outline choice" data-build="ULTRA">Обсудить сборку</a></div></article>
+    </div>
+</section>
+<section id="services" class="services section">
+    <div class="container"><p class="eyebrow">УСЛУГИ</p><h2>Не только сборка</h2>
+        <div class="service-grid">
+            <article><span class="service-icon" aria-hidden="true">01</span><h3>Подбор комплектующих</h3><p>Сбалансированная конфигурация без лишних затрат.</p></article>
+            <article><span class="service-icon" aria-hidden="true">02</span><h3>Сборка компьютера</h3><p>Установка деталей, укладка кабелей и проверка системы.</p></article>
+            <article><span class="service-icon" aria-hidden="true">03</span><h3>Апгрейд</h3><p>Замена компонентов с учётом совместимости.</p></article>
+            <article><span class="service-icon" aria-hidden="true">04</span><h3>Диагностика</h3><p>Поиск причин нестабильной работы и перегрева.</p></article>
+            <article><span class="service-icon" aria-hidden="true">05</span><h3>Обслуживание</h3><p>Чистка от пыли и обслуживание системы охлаждения.</p></article>
+            <article><span class="service-icon" aria-hidden="true">06</span><h3>Настройка системы</h3><p>Драйверы, обновления, проверка температур и стабильности.</p></article>
+        </div>
+    </div>
+</section>
+<section id="process" class="container section process">
+    <img src="rig-assets/pc5.webp" alt="Установка оперативной памяти в компьютер">
+    <div><p class="eyebrow">ПРОЦЕСС</p><h2>Из деталей — в готовый ПК</h2>
+        <ol><li><h3>Обсуждаем задачи</h3><p>Уточняем игры, разрешение монитора и бюджет.</p></li><li><h3>Подбираем и собираем</h3><p>Согласовываем конфигурацию и устанавливаем детали.</p></li><li><h3>Тестируем</h3><p>Проверяем стабильность, температуры и производительность.</p></li></ol>
+        <a class="button" href="#contact">Начать подбор</a>
+    </div>
+</section>
+<section id="gallery" class="gallery-section section">
+    <div class="container"><div class="section-title"><div><p class="eyebrow">ГАЛЕРЕЯ</p><h2>Идеи для твоего ПК</h2></div><div class="slider-controls"><button type="button" id="prev" aria-label="Предыдущий слайд">←</button><button type="button" id="next" aria-label="Следующий слайд">→</button></div></div>
+        <div class="slider" id="slider">
+            <figure><img src="rig-assets/pc1.webp" alt="Чёрная сборка с голубой подсветкой"><figcaption>Black / Cyan</figcaption></figure>
+            <figure><img src="rig-assets/pc2.webp" alt="Белая сборка"><figcaption>White / Violet</figcaption></figure>
+            <figure><img src="rig-assets/pc3.webp" alt="Видеокарта крупным планом"><figcaption>Performance</figcaption></figure>
+            <figure><img src="rig-assets/pc4.webp" alt="Сборка с тёплой подсветкой"><figcaption>Black / Amber</figcaption></figure>
+            <figure><img src="rig-assets/pc5.webp" alt="Монтаж компонентов"><figcaption>Workshop</figcaption></figure>
+            <figure><img src="rig-assets/pc6.webp" alt="Игровое рабочее место"><figcaption>Gaming setup</figcaption></figure>
+        </div>
+        <div id="pager" class="pager" aria-label="Страницы галереи"></div>
+        <p id="slide-count" class="slide-count" aria-live="polite"></p>
+    </div>
+</section>
+<section id="faq" class="container section faq"><div><p class="eyebrow">FAQ</p><h2>Частые вопросы</h2><p>Не нашёл ответ? Напиши нам через форму.</p></div>
+    <div><details><summary>Можно ли собрать компьютер из моих комплектующих?</summary><p>Да, после проверки совместимости и состояния деталей.</p></details>
+    <details><summary>Поможете подобрать ПК под конкретную игру?</summary><p>Да, укажи игры, бюджет и характеристики монитора.</p></details>
+    <details><summary>Можно ли обновить старый компьютер?</summary><p>Да, сначала оцениваем имеющиеся детали, затем предлагаем варианты.</p></details>
+    <details><summary>Как узнать стоимость сборки?</summary><p>Оставь заявку и опиши задачи. Стоимость зависит от комплектующих и объёма работ.</p></details>
+    <details><summary>Какие тесты выполняются после сборки?</summary><p>Проверяем память, процессор, видеокарту, температуры и работу системы под нагрузкой.</p></details></div>
+</section>
+<section id="contact" class="contact section"><div class="container contact-grid">
+    <div><p class="eyebrow">КОНТАКТЫ</p><h2>Соберём твой<br>следующий ПК?</h2><p>Расскажи о своих задачах и бюджете. Заполни форму, чтобы отправить учебную заявку.</p><p class="note">RIG LAB — демонстрационный учебный проект. Комплектации и изображения приведены для примера.</p></div>
+    <form id="contact-form" action="https://formcarry.com/s/SXFCx_Qr7ix" method="post">
+        <label for="fio">ФИО</label><input id="fio" name="fio" placeholder="Иванов Иван Иванович" autocomplete="name" required>
+        <label for="phone">Телефон</label><input id="phone" type="tel" name="phone" placeholder="+7 900 000-00-00" autocomplete="tel" required>
+        <label for="email">Электронная почта</label><input id="email" type="email" name="email" placeholder="name@example.com" autocomplete="email" required>
+        <label for="msg">Комментарий</label><textarea id="msg" name="msg" rows="4" placeholder="Какой компьютер хочешь собрать?" required></textarea>
+        <label class="consent"><input name="consent" type="checkbox" required> Согласен на отправку указанных данных для обработки учебной заявки.</label>
+        <button id="submit" class="button" type="submit">Отправить заявку</button>
+        <p id="status" role="status"></p>
+    </form>
+</div></section>
+</main>
+<footer><div class="container footer"><a class="brand" href="#home">RIG<span>LAB</span></a><p>Качалкин А.В. - учебный проект</p><a href="#home">Наверх ↑</a></div></footer>
+</body>
+</html>
